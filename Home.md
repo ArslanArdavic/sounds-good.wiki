@@ -11,3 +11,4 @@ The [Requirements](wiki/Requirements) are specified according to system and user
 ## Scenarios
 
 User interaction and the system behavior are demonstrated through mock-up scenarios.
+- [Scenario - Playlist Recommandation](wiki/Scenario-‐-Playlist-Recommendation) 
