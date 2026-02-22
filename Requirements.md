@@ -10,8 +10,9 @@
 
 - 1.2.1 Playlist Recommendation
    - 1.2.1.1 The system shall receive a text describing the playlist, from the user. 
-   - 1.2.1.2 The system shall retrieve the details of the tracks to be listed from an LLM instance.
-   - 1.2.1.3 The system shall show a list of recommended Spotify tracks.  
+   - 1.2.1.2 The system should process the text, input by the user, into an LLM prompt suitable for playlist recommendation. 
+   - 1.2.1.3 The system shall retrieve the details of the tracks to be listed from an LLM instance.
+   - 1.2.1.4 The system shall show a list of recommended Spotify tracks.  
 
 - 1.2.2 LLM Integration
    - 1.2.2.1 The system shall send prompts to an LLM instance.
