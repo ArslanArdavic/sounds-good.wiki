@@ -22,5 +22,5 @@
 - The system sends LLM, the prompt.
 - The system receives LLM prompt.
 - The system parses the tracks from the LLM reply.
-- The UI updates, tracks recieved are listed.
+- The UI updates, tracks received are listed.
 
