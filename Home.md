@@ -2,7 +2,7 @@
 
 ## What's the use?
 
-Write what do you want to listen, get real recommendations.
+Write down what do you want to listen and get real recommendations.
 
 ## Requirements
 
