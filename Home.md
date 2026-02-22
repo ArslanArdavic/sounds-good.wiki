@@ -1,8 +1,8 @@
 # :headphones: Sounds Good 
 
-## Description
+## What's the use?
 
-This project aims to enrich the listening experience.
+Write what do you want to listen, get real recommendations.
 
 ## Requirements
 
