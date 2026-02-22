@@ -1,3 +1,6 @@
-### [🎧 Sounds Good](wiki/home)
-___
+## [🎧 Sounds Good](wiki/home)
+
 #### [Requirements](wiki/Requirements)
+
+#### Scenarios
+- [Playlist Recommendation](wiki/Scenario-‐-Playlist-Recommendation)
