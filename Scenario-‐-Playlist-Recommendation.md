@@ -151,3 +151,7 @@
 - **3.1** The system must comply with Spotify API terms of service and rate limits.
 - **3.2** The system requires an active internet connection to function.
 - **3.3** Recommendations are limited to tracks that exist in the user's current Spotify playlists.
+
+## Mock-Up Visuals
+
+[See visuals here.](https://arslanardavic.github.io/sounds-good/sounds_good_complete_flow.html)
