@@ -11,7 +11,11 @@ The [Requirements](wiki/Requirements) are specified according to system and user
 ## Scenarios
 
 User interaction and the system behavior are demonstrated through mock-up scenarios.
-- [Scenario - Playlist Recommandation](wiki/Scenario-‐-Playlist-Recommendation) 
 
-## Requirements Elicitation Questions
-The features to be included within the system are open to discussion and arise through answers to the [Requirements Elicitation Questions](home/Requirements-Elicitation-Questions).
+**Playlist-Recommendation**
+- [Scenario](wiki/Scenario-‐-Playlist-Recommendation) 
+- [Mock-up Visuals](https://arslanardavic.github.io/sounds-good/sounds_good_complete_flow.html)
+
+## Class Diagram
+
+The software architecture is illustrated in the [class diagram.](https://arslanardavic.github.io/sounds-good/sounds_good_mermaid_class_diagram.html) 
