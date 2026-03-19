@@ -20,6 +20,10 @@ User interaction and the system behavior are demonstrated through mock-up scenar
 
 The software architecture is illustrated in the [class diagram.](https://arslanardavic.github.io/sounds-good/sounds_good_mermaid_class_diagram.html) 
 
-## Sequence 
+## Sequence Diagram
 
 Data flow within the Playlist Recommendation scenario is illustred in the [sequence diagram.](https://arslanardavic.github.io/sounds-good/sounds_good_sequence_diagram_pannable.html)
+
+## Implementation Plan
+
+Development stage is detailed through the [Implementation Plan](https://github.com/ArslanArdavic/sounds-good/wiki/implementation_plan) 
